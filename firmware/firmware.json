@@ -1,0 +1,32 @@
+{
+ "name": "nbt_esp32",
+ "version": "1.0.2",
+ "chip": "esp32",
+ "flash_size": "4MB",
+ "parts": [
+  {
+   "file": "bootloader.bin",
+   "offset": 4096,
+   "size": 25184,
+   "sha256": "16d628fc8d0c15948cf1653d59da50f209a8252239a34855ecb7b1b47a2828ec"
+  },
+  {
+   "file": "partitions.bin",
+   "offset": 32768,
+   "size": 3072,
+   "sha256": "0a8b5720e7b77ff11f1462458c3a509dee79224e5279898f26d6a2e3ae0517b7"
+  },
+  {
+   "file": "boot_app0.bin",
+   "offset": 57344,
+   "size": 8192,
+   "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+  },
+  {
+   "file": "nbt_esp32.bin",
+   "offset": 65536,
+   "size": 1148800,
+   "sha256": "17cda30cca0a9d9c51837f0047f7524c926a8a41521894e35698ccb1786965c6"
+  }
+ ]
+}
