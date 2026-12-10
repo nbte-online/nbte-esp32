@@ -1,6 +1,6 @@
 {
  "name": "nbt_esp32",
- "version": "1.0.2",
+ "version": "1.1.0",
  "chip": "esp32",
  "flash_size": "4MB",
  "parts": [
@@ -25,8 +25,8 @@
   {
    "file": "nbt_esp32.bin",
    "offset": 65536,
-   "size": 1148800,
-   "sha256": "17cda30cca0a9d9c51837f0047f7524c926a8a41521894e35698ccb1786965c6"
+   "size": 1151312,
+   "sha256": "6ed96b9a474edcb72e6d0d3f916bf093bbfa58753d000a3fb528d497850a169b"
   }
  ]
 }

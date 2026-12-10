@@ -33,7 +33,7 @@ def info(f, off):
 fw = {"name": "nbt_esp32", "version": ver, "chip": "esp32", "flash_size": "4MB", "parts": [info(f, o) for f, o in parts]}
 with open("firmware/firmware.json", "w") as fh:
     json.dump(fw, fh, indent=1)
-web = {"name": "nbt_esp32 - RaceChrono BLE + App Installer radio", "version": ver, "new_install_prompt_erase": True,
+web = {"name": "nbt_esp32 - internet over USB + App Installer relay", "version": ver, "new_install_prompt_erase": True,
        "builds": [{"chipFamily": "ESP32", "parts": [{"path": f, "offset": o} for f, o in parts]}]}
 with open("web/manifest.json", "w") as fh:
     json.dump(web, fh, indent=1)

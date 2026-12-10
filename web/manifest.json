@@ -1,6 +1,6 @@
 {
- "name": "nbt_esp32 - RaceChrono BLE + App Installer radio",
- "version": "1.0.2",
+ "name": "nbt_esp32 - internet over USB + App Installer relay",
+ "version": "1.1.0",
  "new_install_prompt_erase": true,
  "builds": [
   {
